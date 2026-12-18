@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "deviceName": "Test-Fernseher",
+  "school": "DSB · Testanzeige",
+  "background": "",
+  "backgroundFit": "cover",
+  "backgroundX": 50,
+  "backgroundY": 50,
+  "backgroundColor": "#142438",
+  "accent": "#a6e34d",
+  "textColor": "#ffffff",
+  "panelColor": "#15283c",
+  "panelOpacity": 94,
+  "font": "Arial",
+  "header": true,
+  "clock": true,
+  "settings": true,
+  "headerSize": 24,
+  "headingSize": 20,
+  "tickerSize": 23,
+  "ticker": true,
+  "tickerText": "Testbetrieb – keine echten Vertretungsdaten",
+  "tickerSpeed": 18,
+  "planReload": 120,
+  "plans": [
+    {
+      "enabled": true,
+      "title": "Vertretungsplan 1",
+      "url": "",
+      "x": 2,
+      "y": 13,
+      "w": 47,
+      "h": 76,
+      "heading": true,
+      "zoom": 100
+    },
+    {
+      "enabled": true,
+      "title": "Vertretungsplan 2",
+      "url": "",
+      "x": 51,
+      "y": 13,
+      "w": 47,
+      "h": 76,
+      "heading": true,
+      "zoom": 100
+    }
+  ]
+}
